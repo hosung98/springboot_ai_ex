@@ -1,0 +1,10 @@
+### 1. GET 간단 호출 테스트
+GET http://localhost:8080/api/ai/hello?message=자바 백엔드 개발자에게 한 줄로 인사해줘
+
+### 2. POST JSON 호출 테스트
+POST http://localhost:8080/api/ai/chat
+Content-Type: application/json
+
+{
+  "prompt": "Ollama와 Spring AI의 차이를 한 줄로 설명해줘"
+}

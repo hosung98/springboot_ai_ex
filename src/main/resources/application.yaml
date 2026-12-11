@@ -1,0 +1,14 @@
+server:
+  address: 0.0.0.0 # 모든 네트워크 인터페이스에서 수신
+  port: 8080 # Spring Boot API 서버 포트
+
+spring:
+  ai:
+    ollama:
+      base-url: http://127.0.0.1:11434 # 로컬에서 실행 중인 Ollama 서버 주소
+      chat:
+        options:
+          model: qwen2.5:3b # 경량·고속 응답을 위한 기본 모델 (M1 메모리·속도 고려)
+          temperature: 0.2  # 낮을수록 일관되고 사실 위주의 짧은 답변 생성 (0.0 ~ 2.0)
+          num-ctx: 2048     # 컨텍스트 윈도우 크기(토큰 수); 키울수록 메모리 사용량 증가
+          num-predict: 200  # 최대 생성 토큰 수 제한; 길어지는 추론·응답으로 인한 지연 방지
